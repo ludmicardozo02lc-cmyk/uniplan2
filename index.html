@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniPlan - Organizador de Estudios</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/ca14b9a607.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <h2>UniPlan <i class="fas fa-graduation-cap"></i></h2>
+            <nav>
+                <button class="active"><i class="fas fa-home"></i> Dashboard</button>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1>Mi Panel de Estudio</h1>
+                <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+            </header>
+
+            <section class="quick-stats">
+                <div class="stat-card">
+                    <h3>Próximo Examen</h3>
+                    <p id="next-exam-title">Ninguno</p>
+                    <span id="countdown">-- días restantes</span>
+                </div>
+                <div class="stat-card">
+                    <h3>Materias Activas</h3>
+                    <p id="total-subjects">0</p>
+                </div>
+            </section>
+
+            <section class="content-grid">
+                <div class="card form-card">
+                    <h3><i class="fas fa-plus-circle"></i> Agregar Materia / Examen</h3>
+                    <form id="exam-form">
+                        <input type="text" id="subject-name" placeholder="Nombre de la Materia" required>
+                        <input type="date" id="exam-date" required>
+                        <button type="submit">Guardar</button>
+                    </form>
+                </div>
+
+                <div class="card list-card">
+                    <h3><i class="fas fa-book"></i> Mis Materias</h3>
+                    <div id="subjects-list" class="subjects-list">
+                        </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
